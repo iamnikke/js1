@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<h1 id="target"></h1>
+
+<script>
+
+    let year = parseInt(prompt("Enter a year"));
+
+    target = document.getElementById("target");
+
+    if ((year % 4 === 0 && year % 100 !== 0) || year % 400 === 0) {
+        target.innerHTML = "On karkausvuosi"
+    } else {
+        target.innerHTML = "Ei karkausvuosi";
+    }
+
+</script>
+
+</body>
+</html>

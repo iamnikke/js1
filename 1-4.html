@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<h1 id="target"></h1>
+
+<script>
+
+    let name = prompt("What is your name?");
+    let team;
+
+    let randint = Math.floor(Math.random() * 4)
+
+    console.log(randint);
+
+    if (randint === 0) {
+        team = "Gryffindor"
+    } else if (randint === 1) {
+        team = "Slytherin"
+    } else if (randint === 2) {
+        team = "Hufflepuff"
+    } else if (randint === 3) {
+        team = "Ravenclaw"
+    }
+
+    document.querySelector("#target").innerHTML = name + ", you are " + team;
+
+</script>
+
+</body>
+</html>

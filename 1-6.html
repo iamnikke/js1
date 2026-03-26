@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<h1 id="target"></h1>
+
+
+<script>
+
+    conf = confirm("Should I calculate square root?")
+
+    if (conf == true) {
+        number = parseInt(prompt("Enter number"));
+
+        if (number < 0){
+            alert("The square root of a negative number is not defined");
+        } else {
+            result = Math.sqrt(number);
+            document.getElementById("target").innerHTML = result;
+        }
+
+
+    }
+
+</script>
+</body>
+</html>

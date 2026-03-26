@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<p>Sum</p>
+<h1 id="sum"></h1>
+<p>Product (kertolasku?)</p>
+<h1 id="product"></h1>
+<p>Average</p>
+<h1 id="avg"></h1>
+
+
+<script>
+
+    let number1 = parseInt(prompt('Enter number'));
+    let number2 = parseInt(prompt('Enter number'));
+    let number3 = parseInt(prompt('Enter number'));
+
+    let sum = number1 + number2 + number3;
+    let product = number1 * number2 * number3;
+    let avg = number1 + number2 + number3 / 3;
+
+    document.getElementById('sum').innerHTML = sum;
+    document.getElementById('product').innerHTML = product;
+    document.getElementById('avg').innerHTML = avg;
+
+
+</script>
+
+</body>
+</html>
